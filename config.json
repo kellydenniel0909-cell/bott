@@ -1,0 +1,24 @@
+{
+  "server": {
+    "host": "crafty706.progamer.me",
+    "port": 38482
+  },
+  "account": {
+    "username": "bot",
+    "email": "kellydenniel0909@gmail.com",
+    "offline": false
+  },
+  "afk": {
+    "enabled": true,
+    "behaviorUpdateInterval": 100
+  },
+  "reconnect": {
+    "enabled": true,
+    "delay": 5000,
+    "maxAttempts": 10
+  },
+  "web": {
+    "enabled": false,
+    "port": 3002
+  }
+}
